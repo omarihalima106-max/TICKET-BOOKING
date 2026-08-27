@@ -1,0 +1,4 @@
+:root { --sans: 'Trebuchet MS', sans-serif; --heading: Georgia, serif; font: 16px/1.45 var(--sans); color: #6e7f79; background: #f6f5ef; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select { font: inherit; }
